@@ -1,0 +1,94 @@
+{
+  "_說明": "詞彙表範例。en 是講者會說的英文；zh 留空代表字幕保留英文原文。標了 \"kt\": true 的才會送給 Deepgram 當 keyterm —— 只挑模型很可能聽錯的罕見專有名詞，因為 keyterm 數量過多會讓模型 force-fitting，把音訊裡根本沒說的詞硬湊出來（上限 40 個）。其餘詞條只用於翻譯提示詞，確保同一個詞整場譯法一致。_區塊 只是給人看的分隔標記，程式會忽略。請把這份換成你自己活動的詞彙。",
+  "terms": [
+    {
+      "_區塊": "── 機構、人名、產品名（keyterm 效益最高，排最前面）──"
+    },
+    {
+      "en": "Acme Corporation",
+      "zh": "",
+      "kt": true
+    },
+    {
+      "en": "Dr. Jane Smith",
+      "zh": "",
+      "kt": true
+    },
+    {
+      "_區塊": "── 罕見專有名詞（辨識容易出錯，值得當 keyterm）──"
+    },
+    {
+      "en": "quantum annealing",
+      "zh": "量子退火",
+      "kt": true
+    },
+    {
+      "en": "kubernetes",
+      "zh": "",
+      "kt": true
+    },
+    {
+      "en": "idempotency",
+      "zh": "冪等性",
+      "kt": true
+    },
+    {
+      "_區塊": "── 一般術語（只影響翻譯用詞，不送 keyterm）──"
+    },
+    {
+      "en": "machine learning",
+      "zh": "機器學習"
+    },
+    {
+      "en": "supply chain",
+      "zh": "供應鏈"
+    },
+    {
+      "en": "stakeholder",
+      "zh": "利害關係人"
+    },
+    {
+      "en": "change management",
+      "zh": "變革管理"
+    },
+    {
+      "en": "root cause analysis",
+      "zh": "根本原因分析"
+    },
+    {
+      "en": "case study",
+      "zh": "個案研究"
+    },
+    {
+      "en": "data analysis",
+      "zh": "資料分析"
+    },
+    {
+      "en": "quality control",
+      "zh": "品質管制"
+    },
+    {
+      "_區塊": "── 活動與行程通用 ──"
+    },
+    {
+      "en": "orientation",
+      "zh": "始業說明"
+    },
+    {
+      "en": "keynote",
+      "zh": "主題演講"
+    },
+    {
+      "en": "breakout session",
+      "zh": "分組討論"
+    },
+    {
+      "en": "study visit",
+      "zh": "參訪"
+    },
+    {
+      "en": "itinerary",
+      "zh": "行程"
+    }
+  ]
+}
