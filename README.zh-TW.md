@@ -6,6 +6,11 @@
 
 一位英文講者 →（單向）→ 全場觀眾各自用手機看台灣繁體中文字幕。
 
+<p align="center">
+  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="手機上英文字幕出現後接著補上繁體中文，最後整排手機一起看"></a><br>
+  <sub>觀眾頁的實際畫面，句子與譯文為範例。點圖看完整影片。</sub>
+</p>
+
 [![Node](https://img.shields.io/badge/node-%E2%89%A520-3c873a)](https://nodejs.org)
 [![Dependencies](https://img.shields.io/badge/相依套件-零-brightgreen)](package.json)
 [![PWA](https://img.shields.io/badge/PWA-可安裝-5a4fcf)](public/manifest.webmanifest)

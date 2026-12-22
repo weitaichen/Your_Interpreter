@@ -6,6 +6,11 @@
 
 One speaker talks. Everyone in the room reads Taiwanese Mandarin subtitles on their own phone.
 
+<p align="center">
+  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="English sentences appear on a phone and turn into Traditional Chinese, then a whole row of phones follows along"></a><br>
+  <sub>The real listener page, with sample sentences and sample translations. Click for the full video.</sub>
+</p>
+
 [![Node](https://img.shields.io/badge/node-%E2%89%A520-3c873a)](https://nodejs.org)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)](package.json)
 [![PWA](https://img.shields.io/badge/PWA-installable-5a4fcf)](public/manifest.webmanifest)
