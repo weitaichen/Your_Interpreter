@@ -7,7 +7,7 @@
 One speaker talks. Everyone in the room reads Taiwanese Mandarin subtitles on their own phone.
 
 <p align="center">
-  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="English sentences appear on a phone and turn into Traditional Chinese, then a whole row of phones follows along"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/weitaichen/Your_Interpreter@main/media/intro.mp4"><img src="media/intro.webp" width="840" alt="English sentences appear on a phone and turn into Traditional Chinese, then a whole row of phones follows along"></a><br>
   <sub>The real listener page, with sample sentences and sample translations. Click for the full video.</sub>
 </p>
 
